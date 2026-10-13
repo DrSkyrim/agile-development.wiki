@@ -1,3 +1,5 @@
+https://docs.google.com/document/d/18-k5LKVbSL25jzGowz_R1J5XLmK65X9VuICl08vd-fc/edit?usp=drivesdk
+
 Scope: A 3D city builder game to teach players about city infrastructure and planning. The game has a “God” camera perspective, PC based.
 
 Player draws in roads, which have zones attached to them, which can be designated different things:
