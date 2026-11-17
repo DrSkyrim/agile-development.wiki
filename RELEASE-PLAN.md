@@ -1,4 +1,4 @@
-Release 1 - Sprint 2(Done)
+Release 1 - Sprint 1&2(Done)
 First proof of concept release
 Player can build roads and zone in buildings.
 Github issues: #1, #2, #3 #7, #6, #23
